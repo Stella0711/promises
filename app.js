@@ -1,4 +1,4 @@
-// fetch("https://jsonplaceholder.typicode.com/users/1")
+console.log(fetch("https://jsonplaceholder.typicode.com/users/1"))
 
 // const emailRef = document.querySelector(".email");
 
@@ -6,24 +6,24 @@
 // HOW TO FETCH THE DATA FROM an API
 
 // 1. Then -- must fetch it from the backend and then unlock the promise and make it compatible with the front end.
-// fetch("https://jsonplaceholder.typicode.com/users/1")
-//     .then(response => {
-//         return response.json();
-// })
-//     .then((data) => {
-//         console.log(data);
-//         emailRef.innerHTML = data.email
-//     });
+fetch("https://jsonplaceholder.typicode.com/users/1")
+    .then(response => {
+        return response.json();
+})
+    .then((data) => {
+        console.log(data);
+        emailRef.innerHTML = data.email
+    });
 
 // 2. Async/Await -- DAVID'S PREFERENCE!!
-// async function main() {
-//     const response = await fetch("https://jsonplaceholder.typicode.com/users/1")
-//     const data = await response.json()
-//     console.log(data)
-//     emailRef.innerHTML = data.email
-// }
+async function main() {
+    const response = await fetch("https://jsonplaceholder.typicode.com/users/1")
+    const data = await response.json()
+    console.log(data)
+    emailRef.innerHTML = data.email
+}
 
-// main();
+main();
 
 /**
  * 1. Create a function called `getVideo`
